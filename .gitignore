@@ -1,0 +1,26 @@
+# PowerShell
+*.ps1~
+*.psm1~
+
+# Output files
+*.csv
+*.log
+*.txt
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Results and exports
+results/
+exports/
+output/
